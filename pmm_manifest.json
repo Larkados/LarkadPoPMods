@@ -2,14 +2,14 @@
   "mods": [
     {
       "author": "Larkad",
-      "description": "The Prince battle damaged after 7 years of struggle escaping the Dahaka",
-      "file": "Battle Damaged Prince.jtmod",
+      "description": "Shahdee Dark Goth Look",
+      "file": "Dark Tear Shahdee.jtmod",
       "game": "WW",
-      "id": "battle-damaged-prince",
-      "image": "images/battle-damaged-prince.png",
-      "name": "Battle Damaged Prince",
-      "sha256": "0ea7cc5ecf24b57e37b7c837fb198c6d2e8ebcf7ea54190bf145b6260c0168ea",
-      "size": 401368,
+      "id": "dark-tears-shahdee",
+      "image": "images/dark-tears-shahdee.png",
+      "name": "Dark Tears Shahdee",
+      "sha256": "569ca887693d6c64d77b672e2fef8c584576b787d7b6b2a234af885515fb15ca",
+      "size": 115497,
       "targets": "openjade",
       "type": "mod",
       "version": "1.0"
