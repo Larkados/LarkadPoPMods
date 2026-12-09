@@ -27,6 +27,20 @@
       "targets": "openjade",
       "type": "mod",
       "version": "1.0"
+    },
+    {
+      "author": "Larkad",
+      "description": "The Powerful Empress of time new red design",
+      "file": "Blood Empress.jtmod",
+      "game": "WW",
+      "id": "blood-empress",
+      "image": "images/blood-empress.png",
+      "name": "Blood Empress",
+      "sha256": "dc29e255ca3c79607e4781ed7d59014a7b5c8936ba015b4985e08f44876d96c9",
+      "size": 122659,
+      "targets": "openjade",
+      "type": "mod",
+      "version": "1.0"
     }
   ],
   "schema_version": 1
